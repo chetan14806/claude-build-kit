@@ -1,0 +1,9 @@
+{
+  "name": "agent-build-kit",
+  "version": "0.1.0",
+  "description": "A multi-agent build workflow for Claude Code: rules-first brief, architect, critic, parallel builders with file ownership, eval harness and blind LLM-as-judge rounds.",
+  "author": { "name": "chetan14806" },
+  "repository": "https://github.com/chetan14806/claude-build-kit",
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "hackathon", "architecture", "llm-as-judge", "workflow"]
+}
