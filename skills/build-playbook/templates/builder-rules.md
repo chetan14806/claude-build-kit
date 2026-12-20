@@ -14,6 +14,7 @@ Fill in the real commands for this project.
 1. Edit only the files your work package owns. The design (`docs/01-design.md`) lists them.
 2. Need a change in a file you don't own? Add a request to `docs/integration-notes.md` under your WP. Don't make the change.
 3. Tests for your code live next to your area (list the test folders here).
+4. The independent tester owns `tests/independent/` (change if needed). No builder edits it. If one of its tests fails because of your code, fix your code. If you think the test is wrong, say so in your report.
 
 ## Never
 - Run `git stash`, `git checkout`, `git reset`, `git clean`, `git commit`, `git push` or rewrite history. Other builders share this tree.
