@@ -12,12 +12,14 @@ Fill in the real commands for this project.
 
 ## Ownership
 1. Edit only the files your work package owns. The design (`docs/01-design.md`) lists them.
-2. Need a change in a file you don't own? Add a request to `docs/integration-notes.md` under your WP. Don't make the change.
+2. Need a change in a file you don't own? Add a row to the Open table in `docs/integration-notes.md`, appending with the Edit tool after a fresh read, never rewriting the file. Don't make the change.
 3. Tests for your code live next to your area (list the test folders here).
 4. The independent tester owns `tests/independent/` (change if needed). No builder edits it. If one of its tests fails because of your code, fix your code. If you think the test is wrong, say so in your report.
 
 ## Never
-- Run `git stash`, `git checkout`, `git reset`, `git clean`, `git commit`, `git push` or rewrite history. Other builders share this tree.
+- Run `git stash`, `git checkout`, `git switch`, `git restore`, `git reset`, `git clean`, `git commit`, `git push` or rewrite history. Other builders share this tree.
+- Run a formatter or auto-fixer on files you don't own. Repo-wide format and `--fix` commands are for the orchestrator, between waves.
+- Open, print or quote `.env` files, keys or credentials.
 - Add or upgrade dependencies, or edit lockfiles.
 - Weaken a safety rule, a validation, a test or an eval scenario to make something pass.
 - Put secrets, real personal data or live endpoints in code, tests, fixtures or logs.

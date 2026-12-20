@@ -1,6 +1,6 @@
 # Integration notes
 
-Requests that cross work-package boundaries. A builder adds a request; the orchestrator routes it to the file's owner and marks it done once verified.
+Requests that cross work-package boundaries. A builder adds a request as a new row at the end of the Open table: append only, with a fresh read first, because other builders edit this file at the same time. The orchestrator routes each request to the file's owner and moves it to Done once verified.
 
 ## Open
 

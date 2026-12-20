@@ -1,12 +1,12 @@
 {
   "name": "agent-build-kit",
-  "description": "Multi-agent build workflow for Claude Code: architect, critic, builders and a blind judge.",
+  "description": "Multi-agent build workflow for Claude Code: architect, critic, builders, an independent tester and a blind judge.",
   "owner": { "name": "chetan14806" },
   "plugins": [
     {
       "name": "agent-build-kit",
       "source": "./",
-      "description": "Architect, critic, builder and judge subagents, plus the /build-playbook and /judge-round skills."
+      "description": "Architect, critic, builder, tester and judge subagents, plus the /build-playbook, /test-round and /judge-round skills."
     }
   ]
 }
